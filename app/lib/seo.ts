@@ -19,7 +19,7 @@ export const SITE = {
 	defaultOgImage: "/og-default.png",
 	defaultOgImageAlt:
 		"Harsh Solanki — Production AI systems that ship. Engineering Lead, Applied AI.",
-	twitter: "@HarshSolan24317",
+	twitter: "@b63a7ad1ca92484",
 	locale: "en_US",
 	person: {
 		name: "Harsh Solanki",
@@ -30,7 +30,7 @@ export const SITE = {
 			"https://www.linkedin.com/in/solankiharsh/",
 			"https://own.page/solharsh",
 			"https://github.com/solankiharsh",
-			"https://x.com/HarshSolan24317",
+			"https://x.com/b63a7ad1ca92484",
 			"https://medium.com/@solharsh",
 			"https://substack.com/@solankiharsh",
 		],
