@@ -13,7 +13,7 @@ export function LandingSocialProof() {
 							</span>
 						</div>
 						<p className="text-sm text-volt-parchment max-w-xs tracking-wide">
-							Engineering Lead, Applied AI — shipping systems used at scale.
+							Engineering Lead, Applied AI: shipped systems used at scale.
 						</p>
 					</div>
 					<div className="flex items-center gap-4">
