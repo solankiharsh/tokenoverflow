@@ -114,14 +114,14 @@ const TARGET_PILLARS: TargetPillar[] = [
 
 export function meta({ location }: Route.MetaArgs) {
 	return buildMeta({
-		title: "About — Engineering Lead, Applied AI",
+		title: "About — Principal Platform Architect",
 		description:
-			"Harsh Solanki — Engineering Lead, Applied AI at Deriv (Dubai). 9+ years building ML platforms: feature stores, KaaS notebooks, MLflow. 3× AWS certified.",
+			"Harsh Solanki — Principal Platform Architect at Layer10 (Dubai). 9+ years building ML platforms: feature stores, KaaS notebooks, MLflow. 3× AWS certified.",
 		path: location.pathname,
 		type: "profile",
 		keywords: [
 			"Harsh Solanki about",
-			"AI engineering lead",
+			"principal platform architect",
 			"ML platform engineer",
 			"Target ML platform",
 			"Deriv AI",
@@ -149,8 +149,9 @@ export default function About() {
 					Building AI products until they learn to build themselves.
 				</p>
 				<p className="text-volt-steel leading-relaxed">
-					Engineering Lead — Applied AI at Deriv (Dubai). 9+ years, four of
-					them inside Target's ML Platform — feature store, Kernels-as-a-Service
+					Principal Platform Architect at Layer10 (Dubai). Before that,
+					Engineering Lead for Applied AI at Deriv. 9+ years, four of them
+					inside Target's ML Platform — feature store, Kernels-as-a-Service
 					notebook platform, MLflow, and model delivery. 3× AWS certified.
 					Educator. Professional introvert who thrives on writing to learn
 					and questioning existing processes. Into RAG, MLOps, and C-level
@@ -172,7 +173,7 @@ export default function About() {
 							/>
 						</picture>
 						<figcaption className="comic-heading text-xs mt-2 text-volt-steel text-center">
-							AI leadership & impact at Deriv — product, team, and community.
+							My time at Deriv: product, team and community.
 						</figcaption>
 					</figure>
 				</section>
@@ -181,7 +182,8 @@ export default function About() {
 						$ git log --oneline
 					</h2>
 					<ul className="space-y-1 text-sm text-volt-steel font-mono">
-						<li>Deriv — Engineering Lead, Applied AI (current)</li>
+						<li>Layer10 — Principal Platform Architect (current)</li>
+						<li>Deriv — Engineering Lead, Applied AI</li>
 						<li>Target — Senior → Lead ML Platform Engineer</li>
 						<li>Quantiphi — ML Engineer</li>
 						<li>Amazon — Business Analyst</li>

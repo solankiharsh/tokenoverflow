@@ -15,7 +15,7 @@ export const SITE = {
 	defaultTitle: "Harsh Solanki — Production AI systems that ship",
 	titleTemplate: "%s | Harsh Solanki",
 	defaultDescription:
-		"Engineering Lead, Applied AI at Deriv. I architect production AI systems — multi-agent pipelines, trading engines, MLOps — and write about it occasionally.",
+		"Principal Platform Architect at Layer10. I architect production AI systems: multi-agent pipelines, trading engines and MLOps.",
 	defaultOgImage: "/og-default.png",
 	defaultOgImageAlt:
 		"Harsh Solanki — Production AI systems that ship. Engineering Lead, Applied AI.",
@@ -23,8 +23,8 @@ export const SITE = {
 	locale: "en_US",
 	person: {
 		name: "Harsh Solanki",
-		jobTitle: "Engineering Lead, Applied AI",
-		worksFor: "Deriv",
+		jobTitle: "Principal Platform Architect",
+		worksFor: "Layer10",
 		location: "Dubai, UAE",
 		sameAs: [
 			"https://www.linkedin.com/in/solankiharsh/",

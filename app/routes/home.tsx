@@ -28,7 +28,7 @@ export function meta({ location }: Route.MetaArgs) {
 	return buildMeta({
 		fullTitle: "Harsh Solanki — Production AI systems that ship",
 		description:
-			"Engineering Lead, Applied AI at Deriv. I architect production AI systems — multi-agent pipelines, algorithmic trading engines, and MLOps platforms.",
+			"Principal Platform Architect at Layer10. I architect production AI systems: multi-agent pipelines, trading engines and MLOps.",
 		path: location.pathname,
 		keywords: [
 			"Harsh Solanki",
@@ -36,7 +36,7 @@ export function meta({ location }: Route.MetaArgs) {
 			"AI engineering",
 			"MLOps",
 			"multi-agent systems",
-			"Deriv",
+			"Layer10",
 			"Dubai AI engineer",
 			"production AI",
 		],
