@@ -7,7 +7,6 @@ const DISALLOWED_PATHS = [
 	"/sign-in",
 	"/sign-up",
 	"/cloak",
-	"/wiki",
 ];
 
 const BAD_BOTS = [

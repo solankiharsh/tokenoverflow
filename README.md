@@ -8,6 +8,12 @@
 
 A modern, production-ready template for building full-stack React applications using [React Router](https://reactrouter.com/) and the [Cloudflare Vite plugin](https://developers.cloudflare.com/workers/vite-plugin/).
 
+## The home page
+
+The home page is a finished build of the portfolio: `public/index.html`, `public/assets`, `public/covers` and `public/Pic`. Its source is not in this repo, so change its wording directly in those files. Everything else (`/blog`, `/guides`, `/api/*`) is the React Router app in `app/`.
+
+Merging to `main` publishes the site. Do not run `wrangler deploy` by hand: the next merge replaces it. That is how this portfolio went missing on 23 October 2026.
+
 ## Features
 
 - 🚀 Server-side rendering
