@@ -5,7 +5,7 @@ const socials = [
 	{ href: "https://own.page/solharsh", label: "Own.page" },
 	{ href: "https://github.com/solankiharsh", label: "GitHub" },
 	{ href: "https://www.facebook.com/herschevardhan", label: "Facebook" },
-	{ href: "https://x.com/HarshSolan24317", label: "X" },
+	{ href: "https://x.com/b63a7ad1ca92484", label: "X" },
 	{ href: "https://www.instagram.com/urbansanyaasii/", label: "Instagram" },
 	{ href: "https://medium.com/@solharsh", label: "Medium" },
 	{ href: "https://substack.com/@solankiharsh", label: "Substack" },
