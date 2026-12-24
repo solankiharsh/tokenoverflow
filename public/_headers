@@ -16,3 +16,12 @@
 	X-DNS-Prefetch-Control: on
 	Cross-Origin-Opener-Policy: same-origin
 	Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+
+/
+	X-Content-Type-Options: nosniff
+	Referrer-Policy: strict-origin-when-cross-origin
+	X-Frame-Options: SAMEORIGIN
+	Permissions-Policy: camera=(), microphone=(), geolocation=(), interest-cohort=()
+	X-DNS-Prefetch-Control: on
+	Cross-Origin-Opener-Policy: same-origin
+	Strict-Transport-Security: max-age=63072000; includeSubDomains; preload

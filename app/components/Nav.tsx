@@ -2,8 +2,6 @@ import { Link } from "react-router";
 
 const navItems = [
 	{ to: "/", label: "Home" },
-	{ to: "/about", label: "About" },
-	{ to: "/projects", label: "Projects" },
 	{ to: "/blog", label: "Blog" },
 	{ to: "#subscribe", label: "Subscribe" },
 ];

@@ -21,8 +21,6 @@ const BUILD_DATE = "2026-04-30";
 
 const STATIC_ENTRIES: SitemapEntry[] = [
 	{ loc: "/", changefreq: "weekly", priority: "1.0", lastmod: BUILD_DATE },
-	{ loc: "/about", changefreq: "monthly", priority: "0.8", lastmod: BUILD_DATE },
-	{ loc: "/projects", changefreq: "monthly", priority: "0.8", lastmod: BUILD_DATE },
 	{ loc: "/blog", changefreq: "weekly", priority: "0.9", lastmod: BUILD_DATE },
 ];
 
