@@ -12,6 +12,7 @@ export default [
 	route("voight-kampff", "routes/voight-kampff.tsx"),
 	route("ascii", "routes/ascii-redirect.tsx"),
 	route("vk", "routes/ascii-redirect.tsx", { id: "vk-alias" }),
+	route("guides", "routes/guides-redirect.tsx"),
 	route("api/vk/analyze", "routes/api.vk.analyze.tsx"),
 	route("api/subscribe", "routes/api.subscribe.tsx"),
 
