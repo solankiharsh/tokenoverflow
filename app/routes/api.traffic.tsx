@@ -4,7 +4,7 @@ import type { Route } from "./+types/api.traffic";
 const COUNTER = "https://portfolio-ag9.pages.dev/api/traffic";
 
 export async function action({ request }: Route.ActionArgs) {
-	const { trackView, trackUnique } = (await request.json().catch(() => ({}))) as Record<string, unknown>;
+	const { trackView, trackUnique } = ((await request.json().catch(() => null)) ?? {}) as Record<string, unknown>;
 	return fetch(COUNTER, {
 		method: "POST",
 		headers: { "content-type": "application/json" },
